@@ -178,7 +178,8 @@
     "Andrew Marvell|Upon the Hill and Grove at Bill-borow",
     "Emily Dickinson|There is a shame of nobleness",
     "Edward Thomas|How at Once",
-    "Emily Dickinson|I lost a world the other day"
+    "Emily Dickinson|I lost a world the other day",
+    "Percy Bysshe Shelley|Death"
   ],
   "artworks": [
     "156461",
@@ -339,7 +340,8 @@
     "essay-022",
     "essay-015",
     "essay-009",
-    "essay-008"
+    "essay-008",
+    "essay-020"
   ],
   "stories": [
     "story-016",
@@ -352,7 +354,8 @@
     "story-003",
     "story-012",
     "story-017",
-    "story-001"
+    "story-001",
+    "story-006"
   ],
   "life_lessons": [
     "lesson-025",
@@ -365,6 +368,7 @@
     "lesson-020",
     "lesson-003",
     "lesson-004",
-    "lesson-024"
+    "lesson-024",
+    "lesson-022"
   ]
 }
