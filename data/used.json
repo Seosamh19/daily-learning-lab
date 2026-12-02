@@ -179,7 +179,8 @@
     "Emily Dickinson|There is a shame of nobleness",
     "Edward Thomas|How at Once",
     "Emily Dickinson|I lost a world the other day",
-    "Percy Bysshe Shelley|Death"
+    "Percy Bysshe Shelley|Death",
+    "Percy Bysshe Shelley|Peter Bell the Third. By Miching Mallecho, Esq."
   ],
   "artworks": [
     "156461",
@@ -341,7 +342,8 @@
     "essay-015",
     "essay-009",
     "essay-008",
-    "essay-020"
+    "essay-020",
+    "essay-003"
   ],
   "stories": [
     "story-016",
@@ -355,7 +357,8 @@
     "story-012",
     "story-017",
     "story-001",
-    "story-006"
+    "story-006",
+    "story-004"
   ],
   "life_lessons": [
     "lesson-025",
@@ -369,6 +372,7 @@
     "lesson-003",
     "lesson-004",
     "lesson-024",
-    "lesson-022"
+    "lesson-022",
+    "lesson-007"
   ]
 }
