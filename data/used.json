@@ -180,7 +180,8 @@
     "Edward Thomas|How at Once",
     "Emily Dickinson|I lost a world the other day",
     "Percy Bysshe Shelley|Death",
-    "Percy Bysshe Shelley|Peter Bell the Third. By Miching Mallecho, Esq."
+    "Percy Bysshe Shelley|Peter Bell the Third. By Miching Mallecho, Esq.",
+    "Amy Levy|A Wall Flower"
   ],
   "artworks": [
     "156461",
@@ -343,7 +344,8 @@
     "essay-009",
     "essay-008",
     "essay-020",
-    "essay-003"
+    "essay-003",
+    "essay-010"
   ],
   "stories": [
     "story-016",
@@ -358,7 +360,8 @@
     "story-017",
     "story-001",
     "story-006",
-    "story-004"
+    "story-004",
+    "story-007"
   ],
   "life_lessons": [
     "lesson-025",
@@ -373,6 +376,7 @@
     "lesson-004",
     "lesson-024",
     "lesson-022",
-    "lesson-007"
+    "lesson-007",
+    "lesson-006"
   ]
 }
