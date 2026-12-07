@@ -184,7 +184,8 @@
     "Amy Levy|A Wall Flower",
     "Edgar Allan Poe|To----",
     "Sidney Lanier|Street Cries",
-    "George Gordon, Lord Byron|From the French"
+    "George Gordon, Lord Byron|From the French",
+    "George Gordon, Lord Byron|Song"
   ],
   "artworks": [
     "156461",
@@ -351,7 +352,8 @@
     "essay-010",
     "essay-014",
     "essay-024",
-    "essay-013"
+    "essay-013",
+    "essay-012"
   ],
   "stories": [
     "story-016",
@@ -370,7 +372,8 @@
     "story-007",
     "story-024",
     "story-018",
-    "story-011"
+    "story-011",
+    "story-010"
   ],
   "life_lessons": [
     "lesson-025",
@@ -389,6 +392,7 @@
     "lesson-006",
     "lesson-008",
     "lesson-017",
-    "lesson-018"
+    "lesson-018",
+    "lesson-014"
   ]
 }
