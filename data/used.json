@@ -185,7 +185,8 @@
     "Edgar Allan Poe|To----",
     "Sidney Lanier|Street Cries",
     "George Gordon, Lord Byron|From the French",
-    "George Gordon, Lord Byron|Song"
+    "George Gordon, Lord Byron|Song",
+    "Percy Bysshe Shelley|Mutability"
   ],
   "artworks": [
     "156461",
@@ -353,7 +354,8 @@
     "essay-014",
     "essay-024",
     "essay-013",
-    "essay-012"
+    "essay-012",
+    "essay-018"
   ],
   "stories": [
     "story-016",
@@ -373,7 +375,8 @@
     "story-024",
     "story-018",
     "story-011",
-    "story-010"
+    "story-010",
+    "story-021"
   ],
   "life_lessons": [
     "lesson-025",
@@ -393,6 +396,7 @@
     "lesson-008",
     "lesson-017",
     "lesson-018",
-    "lesson-014"
+    "lesson-014",
+    "lesson-011"
   ]
 }
