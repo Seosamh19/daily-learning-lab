@@ -187,7 +187,8 @@
     "George Gordon, Lord Byron|From the French",
     "George Gordon, Lord Byron|Song",
     "Percy Bysshe Shelley|Mutability",
-    "Edgar Allan Poe|The Happiest Day"
+    "Edgar Allan Poe|The Happiest Day",
+    "John Clare|The Ants"
   ],
   "artworks": [
     "156461",
@@ -357,7 +358,8 @@
     "essay-013",
     "essay-012",
     "essay-018",
-    "essay-004"
+    "essay-004",
+    "essay-021"
   ],
   "stories": [
     "story-016",
@@ -379,7 +381,8 @@
     "story-011",
     "story-010",
     "story-021",
-    "story-014"
+    "story-014",
+    "story-009"
   ],
   "life_lessons": [
     "lesson-025",
@@ -401,6 +404,7 @@
     "lesson-018",
     "lesson-014",
     "lesson-011",
-    "lesson-013"
+    "lesson-013",
+    "lesson-001"
   ]
 }
