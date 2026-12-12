@@ -189,7 +189,8 @@
     "Percy Bysshe Shelley|Mutability",
     "Edgar Allan Poe|The Happiest Day",
     "John Clare|The Ants",
-    "Emily Dickinson|Let down the bars, O Death!"
+    "Emily Dickinson|Let down the bars, O Death!",
+    "Walt Whitman|Poem of Remembrance for a Girl or a Boy"
   ],
   "artworks": [
     "156461",
@@ -361,7 +362,8 @@
     "essay-018",
     "essay-004",
     "essay-021",
-    "essay-023"
+    "essay-023",
+    "essay-017"
   ],
   "stories": [
     "story-016",
@@ -385,7 +387,8 @@
     "story-021",
     "story-014",
     "story-009",
-    "story-008"
+    "story-008",
+    "story-023"
   ],
   "life_lessons": [
     "lesson-025",
@@ -409,6 +412,7 @@
     "lesson-011",
     "lesson-013",
     "lesson-001",
-    "lesson-010"
+    "lesson-010",
+    "lesson-015"
   ]
 }

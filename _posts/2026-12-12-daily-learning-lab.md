@@ -7,17 +7,25 @@ categories: learning
 
 ## 📜 Poem of the Day
 
-**"Let down the bars, O Death!"** — *Emily Dickinson*
+**"Poem of Remembrance for a Girl or a Boy"** — *Walt Whitman*
 
-> Let down the bars, O Death!
-> The tired flocks come in
-> Whose bleating ceases to repeat,
-> Whose wandering is done.
+> YOU just maturing youth! You male or female!
+> Remember the organic compact of These States,
+> Remember the pledge of the Old Thirteen thenceforward to the rights, life, liberty,
+>     equality of
+>   man,
+> Remember what was promulged by the founders, ratified by The States, signed in black and
+>     white
+>   by the Commissioners, and read by Washington at the head of the army,
+> Remember the purposes of the founders,—Remember Washington;
+> Remember the copious humanity streaming from every direction toward America;
+> Remember the hospitality that belongs to nations and men; (Cursed be nation, woman, man,
+>   without hospitality!)
+> Remember, government is to subserve individuals,
+> Not any, not the President, is to have one jot more than you or me,
+> Not any habitan of America is to have one jot less than you or me.
 > 
-> Thine is the stillest night,
-> Thine the securest fold;
-> Too near thou art for seeking thee,
-> Too tender to be told.
+> ...
 
 ---
 
@@ -35,41 +43,41 @@ categories: learning
 
 ## 📝 Short Essay
 
-**The Inner Ring** — C.S. Lewis
+**How Will You Measure Your Life?** — Clayton M. Christensen
 
-*The quest to be inside the invisible inner ring will break your heart unless you break free of it.*
+*The same theories that help companies avoid disruption can help individuals lead meaningful lives.*
 
-🔗 [Read here](https://www.lewissociety.org/innerring/)
+🔗 [Read here](https://hbr.org/2010/07/how-will-you-measure-your-life)
 
-Topic: social dynamics
+Topic: life-design
 
 ---
 
 ## 📖 Short Story
 
-**The Last Leaf** — O. Henry (~10 min)
+**Hills Like White Elephants** — Ernest Hemingway (~8 min)
 
 *Genre: literary fiction*
 
-🔗 [Read here](https://americanliterature.com/author/o-henry/short-story/the-last-leaf)
+🔗 [Read here](https://faculty.weber.edu/jyoung/English%202500/Readings/Hills%20Like%20White%20Elephants.pdf)
 
 ---
 
 ## 💡 Life Lesson
 
-> The purpose of life is not to be happy. It is to be useful, to be honourable, to be compassionate, to have it make some difference that you have lived.
+> The greatest enemy of knowledge is not ignorance; it is the illusion of knowledge.
 >
-> — *Ralph Waldo Emerson*
+> — *Daniel J. Boorstin*
 
-**Reflection:** If you measured today not by happiness but by usefulness, how would you rate it?
+**Reflection:** What do you 'know' that you've never actually tested or verified?
 
 ---
 
 ## 📅 On This Day in History
 
-- **1936** — The beginning of Xi'an incident. As a result, Chiang Kai Shek is captured.
-- **1917** — Father Edward J. Flanagan founds Boys Town as a farm village for wayward boys.
-- **627** — Battle of Nineveh: A Byzantine army under Emperor Heraclius defeats Emperor Khosrau II's Persian forces, commanded by General Rhahzadh.
+- **1901** — Guglielmo Marconi receives the first transatlantic radio signal (the letter "S" [•••] in Morse Code), at Signal Hill in St John's, Newfoundland.
+- **1988** — The Clapham Junction rail crash kills thirty-five and injures hundreds after two collisions of three commuter trains—one of the worst train crashes in the United Kingdom.
+- **2001** — Prime Minister of Vietnam Phan Văn Khải announces the decision on upgrading the Phong Nha–Kẻ Bàng nature reserve to a national park, providing information on projects for the conservation and development of the park and revised maps.
 
 ---
 
