@@ -188,7 +188,8 @@
     "George Gordon, Lord Byron|Song",
     "Percy Bysshe Shelley|Mutability",
     "Edgar Allan Poe|The Happiest Day",
-    "John Clare|The Ants"
+    "John Clare|The Ants",
+    "Emily Dickinson|Let down the bars, O Death!"
   ],
   "artworks": [
     "156461",
@@ -359,7 +360,8 @@
     "essay-012",
     "essay-018",
     "essay-004",
-    "essay-021"
+    "essay-021",
+    "essay-023"
   ],
   "stories": [
     "story-016",
@@ -382,7 +384,8 @@
     "story-010",
     "story-021",
     "story-014",
-    "story-009"
+    "story-009",
+    "story-008"
   ],
   "life_lessons": [
     "lesson-025",
@@ -405,6 +408,7 @@
     "lesson-014",
     "lesson-011",
     "lesson-013",
-    "lesson-001"
+    "lesson-001",
+    "lesson-010"
   ]
 }
