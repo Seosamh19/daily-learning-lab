@@ -190,7 +190,8 @@
     "Edgar Allan Poe|The Happiest Day",
     "John Clare|The Ants",
     "Emily Dickinson|Let down the bars, O Death!",
-    "Walt Whitman|Poem of Remembrance for a Girl or a Boy"
+    "Walt Whitman|Poem of Remembrance for a Girl or a Boy",
+    "Percy Bysshe Shelley|Fragment: 'I Would Not Be a King'"
   ],
   "artworks": [
     "156461",
@@ -363,7 +364,8 @@
     "essay-004",
     "essay-021",
     "essay-023",
-    "essay-017"
+    "essay-017",
+    "essay-011"
   ],
   "stories": [
     "story-016",
@@ -388,7 +390,8 @@
     "story-014",
     "story-009",
     "story-008",
-    "story-023"
+    "story-023",
+    "story-019"
   ],
   "life_lessons": [
     "lesson-025",
@@ -413,6 +416,7 @@
     "lesson-013",
     "lesson-001",
     "lesson-010",
-    "lesson-015"
+    "lesson-015",
+    "lesson-012"
   ]
 }
