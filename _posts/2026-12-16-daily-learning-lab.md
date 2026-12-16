@@ -7,24 +7,24 @@ categories: learning
 
 ## 📜 Poem of the Day
 
-**"Summer and Winter"** — *Percy Bysshe Shelley*
+**"The Birch-Tree at Loschwitz"** — *Amy Levy*
 
-> It was a bright and cheerful afternoon,
-> Towards the end of the sunny month of June,
-> When the north wind congregates in crowds
-> The floating mountains of the silver clouds
-> From the horizon--and the stainless sky
-> Opens beyond them like eternity.
-> All things rejoiced beneath the sun; the weeds,
-> The river, and the corn-fields, and the reeds;
-> The willow leaves that glanced in the light breeze,
-> And the firm foliage of the larger trees.
+> At Loschwitz above the city
+> The air is sunny and chill;
+> The birch-trees and the pine-trees
+> Grow thick upon the hill.
 > 
-> It was a winter such as when birds die
-> In the deep forests; and the fishes lie
-> Stiffened in the translucent ice, which makes
-> Even the mud and slime of the warm lakes
-> A wrinkled clod as hard as brick; and when,
+> Lone and tall, with silver stem,
+> A birch-tree stands apart;
+> The passionate wind of spring-time
+> Stirs in its leafy heart.
+> 
+> I lean against the birch-tree,
+> My arms around it twine;
+> It pulses, and leaps, and quivers,
+> Like a human heart to mine.
+> 
+> One moment I stand, then sudden
 > ...
 
 ---
@@ -43,41 +43,41 @@ categories: learning
 
 ## 📝 Short Essay
 
-**The Pleasure of Finding Things Out** — Richard Feynman
+**This Is Water** — David Foster Wallace
 
-*I was born not knowing and have had only a little time to change that here and there.*
+*The capital-T Truth is about life before death — about making it to 30, or maybe 50, without wanting to shoot yourself in the head.*
 
-🔗 [Read here](https://calteches.library.caltech.edu/35/2/FessayFinding.htm)
+🔗 [Read here](https://fs.blog/david-foster-wallace-this-is-water/)
 
-Topic: science
+Topic: philosophy
 
 ---
 
 ## 📖 Short Story
 
-**The Veldt** — Ray Bradbury (~20 min)
+**To Build a Fire** — Jack London (~25 min)
 
-*Genre: science fiction*
+*Genre: adventure/survival*
 
-🔗 [Read here](https://repositorio.ufsc.br/bitstream/handle/123456789/163728/The%20Veldt%20-%20Ray%20Bradbury.pdf)
+🔗 [Read here](https://americanliterature.com/author/jack-london/short-story/to-build-a-fire)
 
 ---
 
 ## 💡 Life Lesson
 
-> Compound interest is the eighth wonder of the world. He who understands it, earns it; he who doesn't, pays it.
+> The two most important days in your life are the day you are born and the day you find out why.
 >
-> — *Attributed to Albert Einstein*
+> — *Mark Twain*
 
-**Reflection:** Where in your life — finances, relationships, skills — are you benefiting from compounding, and where are you paying compound costs?
+**Reflection:** If you had to articulate your 'why' in one sentence today, what would it be?
 
 ---
 
 ## 📅 On This Day in History
 
+- **2022** — A landslide occurs at a camp at an organic farm near the town of Batang Kali in Selangor, Malaysia, trapping 92 people and killing 31.
+- **2024** — The Abundant Life Christian School shooting in Madison, Wisconsin, United States, takes place, resulting in the death of three people.
 - **1826** — Benjamin W. Edwards rides into Mexican-controlled Nacogdoches, Texas, and declares himself ruler of the Republic of Fredonia.
-- **1863** — American Civil War: Confederate President Jefferson Davis appoints General Joseph E. Johnston to replace General Braxton Bragg as commander of the Army of Tennessee.
-- **1973** — Aeroflot Flight 2022 crashes in the Soviet Union's (now Russia) Volokolamsky District, killing all 51 aboard, including four Lithuanian doctors.
 
 ---
 

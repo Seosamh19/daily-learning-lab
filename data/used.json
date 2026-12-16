@@ -193,7 +193,8 @@
     "Walt Whitman|Poem of Remembrance for a Girl or a Boy",
     "Percy Bysshe Shelley|Fragment: 'I Would Not Be a King'",
     "Robert Herrick|His Age, Dedicated to His Peculiar Friend, Mr. John Wickes, under the Name of Posthumus",
-    "Percy Bysshe Shelley|Summer and Winter"
+    "Percy Bysshe Shelley|Summer and Winter",
+    "Amy Levy|The Birch-Tree at Loschwitz"
   ],
   "artworks": [
     "156461",
@@ -344,12 +345,15 @@
     "4067"
   ],
   "essays": [
-    "essay-015"
+    "essay-015",
+    "essay-006"
   ],
   "stories": [
-    "story-022"
+    "story-022",
+    "story-014"
   ],
   "life_lessons": [
-    "lesson-009"
+    "lesson-009",
+    "lesson-020"
   ]
 }
