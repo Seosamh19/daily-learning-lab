@@ -196,7 +196,8 @@
     "Percy Bysshe Shelley|Summer and Winter",
     "Amy Levy|The Birch-Tree at Loschwitz",
     "Percy Bysshe Shelley|Fragment: Home",
-    "George Gordon, Lord Byron|A Fragment"
+    "George Gordon, Lord Byron|A Fragment",
+    "Geoffrey Chaucer|The Canterbury Tales: The Nun's Priest's Tale"
   ],
   "artworks": [
     "156461",
@@ -350,18 +351,21 @@
     "essay-015",
     "essay-006",
     "essay-020",
-    "essay-007"
+    "essay-007",
+    "essay-022"
   ],
   "stories": [
     "story-022",
     "story-014",
     "story-006",
-    "story-017"
+    "story-017",
+    "story-003"
   ],
   "life_lessons": [
     "lesson-009",
     "lesson-020",
     "lesson-021",
-    "lesson-013"
+    "lesson-013",
+    "lesson-004"
   ]
 }
