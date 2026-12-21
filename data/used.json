@@ -198,7 +198,8 @@
     "Percy Bysshe Shelley|Fragment: Home",
     "George Gordon, Lord Byron|A Fragment",
     "Geoffrey Chaucer|The Canterbury Tales: The Nun's Priest's Tale",
-    "George Gordon, Lord Byron|Marino Faliero, Doge of Venice; an Historical Tragedy, in Five Acts"
+    "George Gordon, Lord Byron|Marino Faliero, Doge of Venice; an Historical Tragedy, in Five Acts",
+    "Alexander Pope|Epilogue to the Satires"
   ],
   "artworks": [
     "156461",
@@ -354,7 +355,8 @@
     "essay-020",
     "essay-007",
     "essay-022",
-    "essay-021"
+    "essay-021",
+    "essay-002"
   ],
   "stories": [
     "story-022",
@@ -362,7 +364,8 @@
     "story-006",
     "story-017",
     "story-003",
-    "story-011"
+    "story-011",
+    "story-009"
   ],
   "life_lessons": [
     "lesson-009",
@@ -370,6 +373,7 @@
     "lesson-021",
     "lesson-013",
     "lesson-004",
-    "lesson-024"
+    "lesson-024",
+    "lesson-023"
   ]
 }
