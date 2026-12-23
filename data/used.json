@@ -200,7 +200,8 @@
     "Geoffrey Chaucer|The Canterbury Tales: The Nun's Priest's Tale",
     "George Gordon, Lord Byron|Marino Faliero, Doge of Venice; an Historical Tragedy, in Five Acts",
     "Alexander Pope|Epilogue to the Satires",
-    "William Blake|The Echoing Green"
+    "William Blake|The Echoing Green",
+    "Lord Alfred Tennyson|Locksley Hall"
   ],
   "artworks": [
     "156461",
@@ -358,7 +359,8 @@
     "essay-022",
     "essay-021",
     "essay-002",
-    "essay-005"
+    "essay-005",
+    "essay-011"
   ],
   "stories": [
     "story-022",
@@ -368,7 +370,8 @@
     "story-003",
     "story-011",
     "story-009",
-    "story-004"
+    "story-004",
+    "story-025"
   ],
   "life_lessons": [
     "lesson-009",
@@ -378,6 +381,7 @@
     "lesson-004",
     "lesson-024",
     "lesson-023",
-    "lesson-006"
+    "lesson-006",
+    "lesson-002"
   ]
 }
