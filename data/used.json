@@ -201,7 +201,8 @@
     "George Gordon, Lord Byron|Marino Faliero, Doge of Venice; an Historical Tragedy, in Five Acts",
     "Alexander Pope|Epilogue to the Satires",
     "William Blake|The Echoing Green",
-    "Lord Alfred Tennyson|Locksley Hall"
+    "Lord Alfred Tennyson|Locksley Hall",
+    "William Topaz McGonagall|Beautiful Newport on the Braes o' the Silvery Tay"
   ],
   "artworks": [
     "156461",
@@ -360,7 +361,8 @@
     "essay-021",
     "essay-002",
     "essay-005",
-    "essay-011"
+    "essay-011",
+    "essay-001"
   ],
   "stories": [
     "story-022",
@@ -371,7 +373,8 @@
     "story-011",
     "story-009",
     "story-004",
-    "story-025"
+    "story-025",
+    "story-021"
   ],
   "life_lessons": [
     "lesson-009",
@@ -382,6 +385,7 @@
     "lesson-024",
     "lesson-023",
     "lesson-006",
-    "lesson-002"
+    "lesson-002",
+    "lesson-018"
   ]
 }
