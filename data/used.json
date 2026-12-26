@@ -203,7 +203,8 @@
     "William Blake|The Echoing Green",
     "Lord Alfred Tennyson|Locksley Hall",
     "William Topaz McGonagall|Beautiful Newport on the Braes o' the Silvery Tay",
-    "Percy Bysshe Shelley|The Same"
+    "Percy Bysshe Shelley|The Same",
+    "William Blake|The Lamb"
   ],
   "artworks": [
     "156461",
@@ -364,7 +365,8 @@
     "essay-005",
     "essay-011",
     "essay-001",
-    "essay-023"
+    "essay-023",
+    "essay-009"
   ],
   "stories": [
     "story-022",
@@ -377,7 +379,8 @@
     "story-004",
     "story-025",
     "story-021",
-    "story-018"
+    "story-018",
+    "story-007"
   ],
   "life_lessons": [
     "lesson-009",
@@ -390,6 +393,7 @@
     "lesson-006",
     "lesson-002",
     "lesson-018",
-    "lesson-015"
+    "lesson-015",
+    "lesson-014"
   ]
 }
