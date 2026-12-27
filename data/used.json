@@ -204,7 +204,8 @@
     "Lord Alfred Tennyson|Locksley Hall",
     "William Topaz McGonagall|Beautiful Newport on the Braes o' the Silvery Tay",
     "Percy Bysshe Shelley|The Same",
-    "William Blake|The Lamb"
+    "William Blake|The Lamb",
+    "Geoffrey Chaucer|The Canterbury Tales: The Canon's Yeoman's Tale"
   ],
   "artworks": [
     "156461",
@@ -366,7 +367,8 @@
     "essay-011",
     "essay-001",
     "essay-023",
-    "essay-009"
+    "essay-009",
+    "essay-003"
   ],
   "stories": [
     "story-022",
@@ -380,7 +382,8 @@
     "story-025",
     "story-021",
     "story-018",
-    "story-007"
+    "story-007",
+    "story-012"
   ],
   "life_lessons": [
     "lesson-009",
@@ -394,6 +397,7 @@
     "lesson-002",
     "lesson-018",
     "lesson-015",
-    "lesson-014"
+    "lesson-014",
+    "lesson-025"
   ]
 }
