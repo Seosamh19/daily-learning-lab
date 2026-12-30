@@ -207,7 +207,8 @@
     "William Blake|The Lamb",
     "Geoffrey Chaucer|The Canterbury Tales: The Canon's Yeoman's Tale",
     "George Gordon, Lord Byron|Answer to a Beautiful Poem, Written by Montgomery, Author of \"The Wanderer of Switzerland,\" Etc., Entitled \"The Common Lot\"",
-    "Robert Browning|Saul"
+    "Robert Browning|Saul",
+    "George Gordon, Lord Byron|Epitaph on John Adams, of Southwell, a Carrier, Who Died of Drunkenness"
   ],
   "artworks": [
     "156461",
@@ -372,7 +373,8 @@
     "essay-009",
     "essay-003",
     "essay-025",
-    "essay-017"
+    "essay-017",
+    "essay-019"
   ],
   "stories": [
     "story-022",
@@ -389,7 +391,8 @@
     "story-007",
     "story-012",
     "story-002",
-    "story-019"
+    "story-019",
+    "story-008"
   ],
   "life_lessons": [
     "lesson-009",
@@ -406,6 +409,7 @@
     "lesson-014",
     "lesson-025",
     "lesson-005",
-    "lesson-007"
+    "lesson-007",
+    "lesson-001"
   ]
 }
