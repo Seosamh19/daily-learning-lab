@@ -210,7 +210,8 @@
     "Robert Browning|Saul",
     "George Gordon, Lord Byron|Epitaph on John Adams, of Southwell, a Carrier, Who Died of Drunkenness",
     "Percy Bysshe Shelley|Fragment: 'Great Spirit'",
-    "Percy Bysshe Shelley|Lines Written among the Euganean Hills"
+    "Percy Bysshe Shelley|Lines Written among the Euganean Hills",
+    "Percy Bysshe Shelley|To a Skylark"
   ],
   "artworks": [
     "156461",
@@ -378,7 +379,8 @@
     "essay-017",
     "essay-019",
     "essay-016",
-    "essay-014"
+    "essay-014",
+    "essay-010"
   ],
   "stories": [
     "story-022",
@@ -398,7 +400,8 @@
     "story-019",
     "story-008",
     "story-005",
-    "story-024"
+    "story-024",
+    "story-023"
   ],
   "life_lessons": [
     "lesson-009",
@@ -418,6 +421,7 @@
     "lesson-007",
     "lesson-001",
     "lesson-016",
-    "lesson-017"
+    "lesson-017",
+    "lesson-012"
   ]
 }
